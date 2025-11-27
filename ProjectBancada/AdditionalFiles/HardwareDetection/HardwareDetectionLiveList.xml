@@ -1,0 +1,9 @@
+<OnlineDevices>
+  <OnlineDevice VendorID="2A" DeviceID="313" TypeID="2A0313" DeviceType="ET200SP">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>
+    </NameOfStation>
+    <MacAddress>EC-1C-5D-D9-1D-7B</MacAddress>
+    <IPAddress>0.0.0.0</IPAddress>
+  </OnlineDevice>
+</OnlineDevices>
